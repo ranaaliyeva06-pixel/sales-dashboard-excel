@@ -2,7 +2,6 @@
 
 Satış məlumatlarının Excel mühitində təhlili və vizuallaşdırılması üzrə layihə. Layihədə əsas satış göstəriciləri, regionlar və məhsul kateqoriyaları üzrə nəticələr vahid hesabat panelində təqdim olunur.
 
-> Layihədə istifadə edilən məlumatlar nümayiş məqsədilə süni şəkildə yaradılıb.
 
 ## Layihənin strukturu
 
