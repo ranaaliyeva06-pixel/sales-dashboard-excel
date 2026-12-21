@@ -1,11 +1,20 @@
 # Sales Dashboard (Excel)
 
-Satış datasının Excel-də analizi. Data sünidir.
+Satış məlumatlarının Excel mühitində təhlili və vizuallaşdırılması üzrə layihə. Layihədə əsas satış göstəriciləri, regionlar və məhsul kateqoriyaları üzrə nəticələr vahid hesabat panelində təqdim olunur.
 
-## Vərəqlər
-- `Dashboard`: əsas göstəricilər, region və kateqoriya üzrə satış, qrafiklər
-- `Satislar`: 200 sifariş (VLOOKUP ilə məhsul məlumatları, filtr)
-- `Mehsullar`: məhsul siyahısı və qiymətlər
+> Layihədə istifadə edilən məlumatlar nümayiş məqsədilə süni şəkildə yaradılıb.
 
-## İstifadə olunanlar
-VLOOKUP, SUMIFS, SUM, COUNT, filtr, sütun qrafikləri.
+## Layihənin strukturu
+
+| Vərəq | Təyinatı |
+|---|---|
+| `Dashboard` | Əsas göstəricilər, region və kateqoriya üzrə satış cədvəlləri və qrafiklər |
+| `Satislar` | 200 sifarişdən ibarət məlumat bazası, filtrləmə imkanı |
+| `Mehsullar` | Məhsul kodları, kateqoriyalar və qiymətlər |
+
+## İstifadə olunan alətlər
+
+- **Məlumatların əlaqələndirilməsi:** VLOOKUP
+- **Hesablamalar:** SUMIFS, SUM, COUNT
+- **Təhlil:** filtrləmə
+- **Vizuallaşdırma:** sütun diaqramları
